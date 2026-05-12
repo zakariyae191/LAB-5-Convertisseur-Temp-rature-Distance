@@ -1,0 +1,23 @@
+R_DEF: Internal format may change without notice
+local
+id action_quitter
+id btnConvertDist
+id btnConvertTemp
+id distInput
+id rbCtoF
+id rbFtoC
+id rbKmToMiles
+id rbMilesToKm
+id rgDist
+id rgTemp
+id tabLayout
+id tempInput
+id tvDistResult
+id tvTempResult
+id viewPager
+layout activity_main
+layout fragment_distance
+layout fragment_temp
+menu main_menu
+string app_name
+style Theme.ConvertTabs

@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ConvertTabs" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#006C67</item>
+        <item name="colorPrimaryVariant">#004D49</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+    </style>
+</resources>
